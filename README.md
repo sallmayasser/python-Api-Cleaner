@@ -140,9 +140,7 @@ Example test included for `fetch_data()` and `clean_data()` functions.
 ![Logs](images/test_exec.png)
 
 ### Demo video 
-<video height="700" width="1200" controls>
-  <source src="images/Demo_video.mp4" type="video/mp4">
-</video>
+[Watch Demo Video](images/Demo_video.mp4)
 
 ---
 
