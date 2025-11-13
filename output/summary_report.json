@@ -1,0 +1,14 @@
+{
+  "total_rows":{
+    "0":100
+  },
+  "valid_rows":{
+    "0":100
+  },
+  "dropped_rows":{
+    "0":0
+  },
+  "format":{
+    "0":"json"
+  }
+}
